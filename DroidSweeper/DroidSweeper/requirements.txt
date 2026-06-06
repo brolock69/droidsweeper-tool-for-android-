@@ -1,0 +1,6 @@
+# DroidSweeper dependencies
+# Python 3.8+ is required.
+# tkinter ships with most Python distributions (python3-tk on Linux).
+# customtkinter is optional — the app runs fine without it.
+
+customtkinter>=5.2.0  # optional
